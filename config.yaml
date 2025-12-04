@@ -1,0 +1,12 @@
+host: archlinux
+enabled_modules:
+- cli-tools/cli-apps
+- window-managers/hyprland
+- dev/lazyvim
+- main-apps
+- gaming/gaming-packages
+additional_packages: []
+backup_tool: null
+snapper_config: root
+flatpak_scope: user
+auto_prune: false

@@ -1,0 +1,9 @@
+hooks:
+- executed_at: 2025-12-04T03:36:51.858792531+00:00
+  module: window-managers/hyprland
+  script: /home/blis/.config/arch-config/scripts/install-hyprland-dotfiles.sh
+  script_hash: '4610727359326559286'
+- executed_at: 2025-12-04T03:36:52.412627953+00:00
+  module: dev/lazyvim
+  script: /home/blis/.config/arch-config/scripts/install-lazyvim.sh
+  script_hash: '13267194243025071370'
